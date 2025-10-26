@@ -1,0 +1,10 @@
+{
+  "id": "markdown-heading-display",
+  "name": "Markdown Heading Display",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "見出し記号（#, ##, ###など）を常に表示して視認性を向上させるプラグイン",
+  "author": "Your Name",
+  "authorUrl": "https://github.com/yourusername",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,48 @@
+/* 見出し記号のスタイル */
+.cm-formatting-header {
+	display: inline !important;
+	opacity: 0.5;
+	color: var(--text-muted);
+	font-weight: normal;
+	margin-right: 0.25em;
+}
+
+/* ライブプレビューモードでの見出し記号 */
+.markdown-source-view.mod-cm6 .cm-line .cm-formatting-header {
+	display: inline !important;
+}
+
+/* 見出し記号ウィジェット */
+.cm-heading-marker {
+	color: var(--text-muted);
+	opacity: 0.5;
+	user-select: none;
+	pointer-events: none;
+	font-weight: normal;
+}
+
+/* 各見出しレベルでの記号の色分け（オプション） */
+.cm-header-1 .cm-formatting-header {
+	opacity: 0.7;
+	font-weight: bold;
+}
+
+.cm-header-2 .cm-formatting-header {
+	opacity: 0.65;
+}
+
+.cm-header-3 .cm-formatting-header {
+	opacity: 0.6;
+}
+
+.cm-header-4 .cm-formatting-header {
+	opacity: 0.55;
+}
+
+.cm-header-5 .cm-formatting-header {
+	opacity: 0.5;
+}
+
+.cm-header-6 .cm-formatting-header {
+	opacity: 0.45;
+}
